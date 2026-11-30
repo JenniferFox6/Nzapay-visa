@@ -109,8 +109,6 @@ NZAPAY 虚拟卡可根据卡片支持范围，用于尝试支付以下服务：
 
 ## 四、Nzapay 平台费用及充值费率
 
-<img width="1353" height="691" alt="屏幕截图 2026-11-17 220920" src="https://github.com/user-attachments/assets/23e76a79-fcb8-4c17-8c61-e3c3caa56083" />
-
 
 选择虚拟信用卡平台，除了卡片功能之外，费用结构也是用户最关心的问题之一。
 
@@ -259,7 +257,7 @@ Nzapay 支持使用 USDT 为账户充值，用户可以根据平台支持的网�
 
 **官方平台：Nzapay**
 
-👉 [点这里注册 Nzapay ](https://nzapay.com/?partner=780094910139317379)
+👉 [点这里注册 Nzapay ](https://www.nzapay.com/start?partner_code=104780094910139317379)
 
 建议通过官方入口注册，并以账户后台实时显示的卡片费用、充值规则及服务条款为准。
 
