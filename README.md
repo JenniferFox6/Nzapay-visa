@@ -252,7 +252,6 @@ Nzapay 支持使用 USDT 为账户充值，用户可以根据平台支持的网�
 - 支持一次性虚拟卡
 - 提供 API 接口
 - 邀请好友消费可获得 30% 返佣
-<img width="1392" height="734" alt="屏幕截图 2026-11-17 221541" src="https://github.com/user-attachments/assets/c2423ec2-1cb2-400c-ba39-0707dfda808a" />
 
 
 **官方平台：Nzapay**
